@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SplitMenuButton?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="537.0" prefWidth="671.0" tabClosingPolicy="UNAVAILABLE" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26">
+  <tabs>
+    <Tab text="Cuentas">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <VBox layoutX="9.0" layoutY="4.0" prefHeight="368.0" prefWidth="594.0" spacing="15.0" AnchorPane.topAnchor="4.0">
+                     <children>
+                        <TitledPane alignment="TOP_LEFT" collapsible="false" minHeight="-Infinity" minWidth="-Infinity" prefHeight="118.0" prefWidth="655.0" text=" Registrar Gasto">
+                           <content>
+                              <HBox prefHeight="88.0" prefWidth="579.0" spacing="20.0">
+                                 <children>
+                                    <VBox prefHeight="76.0" prefWidth="103.0" spacing="10.0">
+                                       <children>
+                                          <Label text="Cantidad">
+                                             <font>
+                                                <Font size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="Cantidad" prefHeight="27.0" prefWidth="73.0" />
+                                       </children>
+                                    </VBox>
+                                    <VBox prefHeight="76.0" prefWidth="118.0" spacing="10.0">
+                                       <children>
+                                          <Label text="Fecha">
+                                             <font>
+                                                <Font size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <DatePicker fx:id="Fecha" prefHeight="27.0" prefWidth="114.0" />
+                                       </children>
+                                    </VBox>
+                                    <VBox prefHeight="76.0" prefWidth="109.0" spacing="10.0">
+                                       <children>
+                                          <Label text="Categoría">
+                                             <font>
+                                                <Font size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <SplitMenuButton fx:id="Categoria" mnemonicParsing="false" text="SplitMenuButton">
+                                            <items>
+                                              <MenuItem mnemonicParsing="false" text="Action 1" />
+                                              <MenuItem mnemonicParsing="false" text="Action 2" />
+                                            </items>
+                                          </SplitMenuButton>
+                                       </children>
+                                    </VBox>
+                                    <VBox prefHeight="76.0" prefWidth="121.0" spacing="10.0">
+                                       <children>
+                                          <Label text="Descripción">
+                                             <font>
+                                                <Font size="14.0" />
+                                             </font>
+                                          </Label>
+                                          <TextField fx:id="Descripcion" prefHeight="27.0" prefWidth="114.0" />
+                                       </children>
+                                    </VBox>
+                                    <VBox prefHeight="78.0" prefWidth="80.0">
+                                       <children>
+                                          <Button mnemonicParsing="false" text="Guardar" />
+                                       </children>
+                                       <padding>
+                                          <Insets left="10.0" top="30.0" />
+                                       </padding>
+                                    </VBox>
+                                 </children>
+                                 <padding>
+                                    <Insets left="15.0" top="10.0" />
+                                 </padding>
+                                 <opaqueInsets>
+                                    <Insets />
+                                 </opaqueInsets>
+                              </HBox>
+                           </content>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </TitledPane>
+                        <TitledPane animated="false" collapsible="false" text="Filtros">
+                          <content>
+                            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="92.0" prefWidth="592.0">
+                                 <children>
+                                    <HBox layoutX="10.0" prefHeight="93.0" prefWidth="642.0" spacing="15.0">
+                                       <children>
+                                          <VBox prefHeight="93.0" prefWidth="96.0" spacing="10.0">
+                                             <children>
+                                                <Label text="Mes">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Label>
+                                                <SplitMenuButton mnemonicParsing="false" text="SplitMenuButton">
+                                                  <items>
+                                                    <MenuItem mnemonicParsing="false" text="Action 1" />
+                                                    <MenuItem mnemonicParsing="false" text="Action 2" />
+                                                  </items>
+                                                </SplitMenuButton>
+                                             </children>
+                                          </VBox>
+                                          <VBox prefHeight="93.0" prefWidth="109.0" spacing="10.0">
+                                             <children>
+                                                <Label text="Categoría">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Label>
+                                                <SplitMenuButton mnemonicParsing="false" text="SplitMenuButton">
+                                                  <items>
+                                                    <MenuItem mnemonicParsing="false" text="Action 1" />
+                                                    <MenuItem mnemonicParsing="false" text="Action 2" />
+                                                  </items>
+                                                </SplitMenuButton>
+                                             </children>
+                                          </VBox>
+                                          <VBox prefHeight="93.0" prefWidth="109.0" spacing="10.0">
+                                             <children>
+                                                <Label text="Desde">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Label>
+                                                <DatePicker />
+                                             </children>
+                                          </VBox>
+                                          <VBox prefHeight="93.0" prefWidth="107.0" spacing="10.0">
+                                             <children>
+                                                <Label text="Hasta">
+                                                   <font>
+                                                      <Font size="15.0" />
+                                                   </font>
+                                                </Label>
+                                                <DatePicker />
+                                             </children>
+                                          </VBox>
+                                          <VBox prefHeight="93.0" prefWidth="52.0">
+                                             <children>
+                                                <Button mnemonicParsing="false" text="Filtrar" />
+                                             </children>
+                                             <padding>
+                                                <Insets top="30.0" />
+                                             </padding>
+                                          </VBox>
+                                          <VBox prefHeight="200.0" prefWidth="100.0">
+                                             <children>
+                                                <Button mnemonicParsing="false" text="Quitar Filtros" />
+                                             </children>
+                                             <opaqueInsets>
+                                                <Insets />
+                                             </opaqueInsets>
+                                             <padding>
+                                                <Insets top="30.0" />
+                                             </padding>
+                                          </VBox>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </AnchorPane>
+                          </content>
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </TitledPane>
+                     </children>
+                  </VBox>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab text="Untitled Tab 2">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+      </content>
+    </Tab>
+  </tabs>
+</TabPane>
