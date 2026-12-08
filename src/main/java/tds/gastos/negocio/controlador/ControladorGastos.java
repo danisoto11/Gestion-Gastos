@@ -1,6 +1,8 @@
 package tds.gastos.negocio.controlador;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 import tds.gastos.negocio.modelo.Gasto;
@@ -11,8 +13,8 @@ import tds.gastos.negocio.modelo.Categoria;
 public class ControladorGastos {
 	
 	//TEMPORALMENTE, hasta que se creen los repositorios
-	private List<Gasto> gastos;
-	private Set<Categoria> categorias;
+	private List<Gasto> gastos = new ArrayList<>();
+	private Set<Categoria> categorias = new HashSet<>();
 	
 	// GASTOS
 	public boolean registrarGasto(double cantidad, LocalDate fecha, String descripcion, Categoria categoria) {
@@ -26,11 +28,10 @@ public class ControladorGastos {
 	}
 
 	public boolean editarGasto(Gasto gasto, double cantidad, LocalDate fecha, String descripcion, Categoria categoria) {
-		gasto.setCantidad(cantidad);
-		gasto.setCategoria(categoria);
-		gasto.setDescripcion(descripcion);
-		gasto.setFecha(fecha);
-		return false;
+		if (!gastos.contains(gasto))
+			return false;
+		gasto.editarGasto(cantidad, fecha, descripcion, categoria);
+		return true;
 		//ALERTA
 	}
 	
